@@ -1,0 +1,81 @@
+[
+  { "country": "México", "confederation": "CONCACAF", "group": "A",
+    "players": [
+      { "name": "Guillermo Ochoa", "position": "Portero", "number": 13 },
+      { "name": "Hirving Lozano", "position": "Delantero", "number": 22 }
+    ]
+  },
+  { "country": "Sudáfrica", "confederation": "CAF", "group": "A", "players": [] },
+  { "country": "Corea del Sur", "confederation": "AFC", "group": "A", "players": [] },
+  { "country": "Chequia", "confederation": "UEFA", "group": "A", "players": [] },
+
+  { "country": "Canadá", "confederation": "CONCACAF", "group": "B", "players": [] },
+  { "country": "Bosnia y Herzegovina", "confederation": "UEFA", "group": "B", "players": [] },
+  { "country": "Qatar", "confederation": "AFC", "group": "B", "players": [] },
+  { "country": "Suiza", "confederation": "UEFA", "group": "B", "players": [] },
+
+  { "country": "Brasil", "confederation": "CONMEBOL", "group": "C",
+    "players": [
+      { "name": "Neymar", "position": "Delantero", "number": 10 },
+      { "name": "Alisson", "position": "Portero", "number": 1 }
+    ]
+  },
+  { "country": "Marruecos", "confederation": "CAF", "group": "C", "players": [] },
+  { "country": "Haití", "confederation": "CONCACAF", "group": "C", "players": [] },
+  { "country": "Escocia", "confederation": "UEFA", "group": "C", "players": [] },
+
+  { "country": "Estados Unidos", "confederation": "CONCACAF", "group": "D", "players": [] },
+  { "country": "Paraguay", "confederation": "CONMEBOL", "group": "D", "players": [] },
+  { "country": "Australia", "confederation": "AFC", "group": "D", "players": [] },
+  { "country": "Turquía", "confederation": "UEFA", "group": "D", "players": [] },
+
+  { "country": "Alemania", "confederation": "UEFA", "group": "E",
+    "players": [
+      { "name": "Manuel Neuer", "position": "Portero", "number": 1 },
+      { "name": "Thomas Müller", "position": "Delantero", "number": 13 }
+    ]
+  },
+  { "country": "Curazao", "confederation": "CONCACAF", "group": "E", "players": [] },
+  { "country": "Costa de Marfil", "confederation": "CAF", "group": "E", "players": [] },
+  { "country": "Ecuador", "confederation": "CONMEBOL", "group": "E", "players": [] },
+
+  { "country": "Países Bajos", "confederation": "UEFA", "group": "F", "players": [] },
+  { "country": "Japón", "confederation": "AFC", "group": "F", "players": [] },
+  { "country": "Suecia", "confederation": "UEFA", "group": "F", "players": [] },
+  { "country": "Túnez", "confederation": "CAF", "group": "F", "players": [] },
+
+  { "country": "Bélgica", "confederation": "UEFA", "group": "G", "players": [] },
+  { "country": "Egipto", "confederation": "CAF", "group": "G", "players": [] },
+  { "country": "Irán", "confederation": "AFC", "group": "G", "players": [] },
+  { "country": "Nueva Zelanda", "confederation": "OFC", "group": "G", "players": [] },
+
+  { "country": "España", "confederation": "UEFA", "group": "H", "players": [] },
+  { "country": "Cabo Verde", "confederation": "CAF", "group": "H", "players": [] },
+  { "country": "Arabia Saudita", "confederation": "AFC", "group": "H", "players": [] },
+  { "country": "Uruguay", "confederation": "CONMEBOL", "group": "H", "players": [] },
+
+  { "country": "Francia", "confederation": "UEFA", "group": "I", "players": [] },
+  { "country": "Senegal", "confederation": "CAF", "group": "I", "players": [] },
+  { "country": "Irak", "confederation": "AFC", "group": "I", "players": [] },
+  { "country": "Noruega", "confederation": "UEFA", "group": "I", "players": [] },
+
+  { "country": "Argentina", "confederation": "CONMEBOL", "group": "J",
+    "players": [
+      { "name": "Lionel Messi", "position": "Delantero", "number": 10 },
+      { "name": "Emiliano Martínez", "position": "Portero", "number": 23 }
+    ]
+  },
+  { "country": "Argelia", "confederation": "CAF", "group": "J", "players": [] },
+  { "country": "Austria", "confederation": "UEFA", "group": "J", "players": [] },
+  { "country": "Jordania", "confederation": "AFC", "group": "J", "players": [] },
+
+  { "country": "Portugal", "confederation": "UEFA", "group": "K", "players": [] },
+  { "country": "Congo DR", "confederation": "CAF", "group": "K", "players": [] },
+  { "country": "Uzbekistán", "confederation": "AFC", "group": "K", "players": [] },
+  { "country": "Colombia", "confederation": "CONMEBOL", "group": "K", "players": [] },
+
+  { "country": "Inglaterra", "confederation": "UEFA", "group": "L", "players": [] },
+  { "country": "Croacia", "confederation": "UEFA", "group": "L", "players": [] },
+  { "country": "Ghana", "confederation": "CAF", "group": "L", "players": [] },
+  { "country": "Panamá", "confederation": "CONCACAF", "group": "L", "players": [] }
+]

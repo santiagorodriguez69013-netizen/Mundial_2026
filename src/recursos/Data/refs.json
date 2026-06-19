@@ -1,0 +1,14 @@
+[
+  { "name": "César Ramos", "country": "México", "role": "Principal" },
+  { "name": "Katia García", "country": "México", "role": "Asistente" },
+  { "name": "Ismail Elfath", "country": "EE.UU.", "role": "Principal" },
+  { "name": "Tori Penso", "country": "EE.UU.", "role": "Principal" },
+  { "name": "Drew Fischer", "country": "Canadá", "role": "VAR" },
+  { "name": "Facundo Tello", "country": "Argentina", "role": "Principal" },
+  { "name": "Raphael Claus", "country": "Brasil", "role": "Principal" },
+  { "name": "Wilton Sampaio", "country": "Brasil", "role": "Principal" },
+  { "name": "Szymon Marciniak", "country": "Polonia", "role": "Principal" },
+  { "name": "Anthony Taylor", "country": "Inglaterra", "role": "Principal" },
+  { "name": "Michael Oliver", "country": "Inglaterra", "role": "Principal" },
+  { "name": "Stephanie Frappart", "country": "Francia", "role": "Principal" }
+]

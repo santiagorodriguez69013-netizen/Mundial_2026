@@ -1,0 +1,18 @@
+[
+  { "name": "Estadio Azteca", "city": "Ciudad de México", "country": "México", "capacity": "87,523" },
+  { "name": "Estadio Akron", "city": "Guadalajara", "country": "México", "capacity": "48,071" },
+  { "name": "Estadio BBVA", "city": "Monterrey", "country": "México", "capacity": "53,500" },
+  { "name": "MetLife Stadium", "city": "New Jersey", "country": "EE.UU.", "capacity": "82,500" },
+  { "name": "AT&T Stadium", "city": "Dallas", "country": "EE.UU.", "capacity": "94,000" },
+  { "name": "Mercedes-Benz Stadium", "city": "Atlanta", "country": "EE.UU.", "capacity": "75,000" },
+  { "name": "Hard Rock Stadium", "city": "Miami", "country": "EE.UU.", "capacity": "65,000" },
+  { "name": "SoFi Stadium", "city": "Los Ángeles", "country": "EE.UU.", "capacity": "70,000" },
+  { "name": "Levi's Stadium", "city": "Santa Clara", "country": "EE.UU.", "capacity": "68,500" },
+  { "name": "Lumen Field", "city": "Seattle", "country": "EE.UU.", "capacity": "68,000" },
+  { "name": "Gillette Stadium", "city": "Boston", "country": "EE.UU.", "capacity": "65,878" },
+  { "name": "Arrowhead Stadium", "city": "Kansas City", "country": "EE.UU.", "capacity": "76,416" },
+  { "name": "NRG Stadium", "city": "Houston", "country": "EE.UU.", "capacity": "72,220" },
+  { "name": "Lincoln Financial Field", "city": "Filadelfia", "country": "EE.UU.", "capacity": "69,796" },
+  { "name": "BMO Field", "city": "Toronto", "country": "Canadá", "capacity": "45,000" },
+  { "name": "BC Place", "city": "Vancouver", "country": "Canadá", "capacity": "54,500" }
+]
